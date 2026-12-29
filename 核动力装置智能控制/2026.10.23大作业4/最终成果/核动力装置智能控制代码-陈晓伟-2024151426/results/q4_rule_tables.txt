@@ -1,0 +1,35 @@
+模糊控制规则表 Δu (行: E=NB..PB, 列: EC=NB..PB)
+ NB  NB  NM  NM  NS  ZO  ZO
+ NB  NB  NM  NS  NS  ZO  PS
+ NM  NM  NM  NS  ZO  PS  PS
+ NM  NM  NS  ZO  PS  PM  PM
+ NS  NS  ZO  PS  PM  PM  PM
+ NS  ZO  PS  PS  PM  PB  PB
+ ZO  ZO  PM  PM  PM  PB  PB
+
+ΔKp 规则表
+ PB  PB  PB  PM  PS  PS  ZO
+ PB  PM  PM  PS  ZO  ZO  NS
+ PM  PS  PS  ZO  NS  NS  NM
+ NM  NS  NS  ZO  NS  NS  NM
+ NM  NS  NS  ZO  PS  PS  PM
+ NS  ZO  ZO  PS  PM  PM  PB
+ ZO  PS  PS  PM  PB  PB  PB
+
+ΔKi 规则表
+ NB  NB  NB  NB  NB  NB  NB
+ NS  NS  NS  NS  NM  NM  NM
+ PS  PS  PS  PS  ZO  ZO  ZO
+ PM  PM  PM  PM  PM  PM  PM
+ ZO  ZO  ZO  PS  PS  PS  PS
+ NM  NM  NM  NS  NS  NS  NS
+ NB  NB  NB  NB  NB  NB  NB
+
+ΔKd 规则表
+ ZO  NS  NM  NB  NM  NS  ZO
+ PS  ZO  NS  NM  NS  ZO  PS
+ PM  PS  ZO  NS  ZO  PS  PM
+ PB  PM  PS  ZO  PS  PM  PB
+ PM  PS  ZO  NS  ZO  PS  PM
+ PS  ZO  NS  NM  NS  ZO  PS
+ ZO  NS  NM  NB  NM  NS  ZO
